@@ -75,6 +75,7 @@ void title()
   fmt::print(
     "                 | The OpenMC Monte Carlo Code\n"
     "       Copyright | 2011-2022 MIT, UChicago Argonne LLC, and contributors\n"
+	"   Custom Editor | Theodore Ong \n"
     "         License | https://docs.openmc.org/en/latest/license.html\n"
     "         Version | {}.{}.{}{}\n",
     VERSION_MAJOR, VERSION_MINOR, VERSION_RELEASE, VERSION_DEV ? "-dev" : "");

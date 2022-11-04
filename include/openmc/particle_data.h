@@ -7,6 +7,7 @@
 #include "openmc/random_lcg.h"
 #include "openmc/tallies/filter_match.h"
 #include "openmc/vector.h"
+#include <cstdint>
 
 #ifdef DAGMC
 #include "DagMC.hpp"
@@ -28,7 +29,7 @@ constexpr int MAX_DELAYED_GROUPS {8};
 constexpr double CACHE_INVALID {-1.0};
 
 // Maximum number of collisions/crossings
-constexpr int MAX_EVENTS {100000000};
+constexpr int MAX_EVENTS {INT32_MAX};
 
 //==========================================================================
 // Aliases and type definitions

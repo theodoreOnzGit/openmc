@@ -4,6 +4,7 @@
 #include <cmath>     // log, abs
 
 #include <fmt/core.h>
+#include <string>
 
 #include "openmc/bank.h"
 #include "openmc/capi.h"
@@ -331,7 +332,8 @@ void Particle::event_revive_from_secondary()
   ++n_event();
   if (n_event() == MAX_EVENTS) {
     warning("Particle " + std::to_string(id()) +
-            " underwent maximum number of events.");
+            " underwent maximum number of events. Max events = " +
+			std::to_string(MAX_EVENTS));
     wgt() = 0.0;
   }
 
